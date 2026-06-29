@@ -1,0 +1,42 @@
+# =========================
+# Spring Boot / Maven
+# =========================
+target/
+*.jar
+*.war
+*.ear
+
+# =========================
+# React / Node
+# =========================
+node_modules/
+dist/
+hostel-food-feedback-frontend/node_modules/
+hostel-food-feedback-frontend/dist/
+
+# Environment files
+.env
+.env.local
+
+# =========================
+# IDE Files
+# =========================
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Archives
+# =========================
+*.zip

@@ -1,0 +1,5 @@
+export const ROLES = {
+  STUDENT: 'ROLE_STUDENT',
+  ADMIN: 'ROLE_ADMIN',
+  MANAGEMENT: 'ROLE_MANAGEMENT',
+};
